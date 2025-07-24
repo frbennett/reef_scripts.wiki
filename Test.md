@@ -1,4 +1,4 @@
-To enable the **Ensemble Smoother with Multiple Data Assimilations (ES-MDA)** to infer the **observation error covariance matrix ($\mathbf{C}_d$)**, we can integrate a hierarchical Bayesian approach into the ES-MDA framework. Below is a structured method to achieve this:
+To hey enable the **Ensemble Smoother with Multiple Data Assimilations (ES-MDA)** to infer the **observation error covariance matrix ($\mathbf{C}_d$)**, we can integrate a hierarchical Bayesian approach into the ES-MDA framework. Below is a structured method to achieve this:
 
 ---
 
